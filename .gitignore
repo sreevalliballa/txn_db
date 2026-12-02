@@ -1,1 +1,4 @@
-main
+txndb
+*.o
+a.out
+.vscode/
