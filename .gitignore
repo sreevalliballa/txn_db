@@ -1,4 +1,4 @@
 txndb
 *.o
 a.out
-.vscode/
+.vscode/main
